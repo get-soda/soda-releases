@@ -3,6 +3,22 @@
     <channel>
         <title>Soda</title>
         <item>
+            <title>1.0.16-beta.2</title>
+            <pubDate>Fri, 27 Nov 2026 19:12:50 +0800</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611271848</sparkle:version>
+            <sparkle:shortVersionString>1.0.16-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/get-soda/soda-releases/main/releases/Soda-1.0.16-beta.2.zip" length="59896457" type="application/octet-stream" sparkle:edSignature="MK5EQzgVTlhrDYwOo2li0uyaV1HstBIxVdqFPiZYnlMHhNlqbadnAohHP/ALGSAQB6pfnDGJBbT+fYVslCLjDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/get-soda/soda-releases/main/releases/Soda202611271848-202611270857.delta" sparkle:deltaFrom="202611270857" length="5779214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U2isL1c1/GOma7dBQg7a+8bc3gS/ss4gxvenitMVVVnW6ab0TsieVZIDhweEx07VkUfCog6jHyavlAHJSTA2Cg=="/>
+                <enclosure url="https://raw.githubusercontent.com/get-soda/soda-releases/main/releases/Soda202611271848-202611131755.delta" sparkle:deltaFrom="202611131755" length="11271998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hQDn3HalfzW0a8axt1O9Jrc75MJYovvRv7nEF+QrqUxqbIwzmq+TVxS6Ba5XbyO0EhmNXYaxs1oY3oIXP9sXBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/get-soda/soda-releases/main/releases/Soda202611271848-202611131701.delta" sparkle:deltaFrom="202611131701" length="11270450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TAJvKpTXpClSEC+wmbN54QfHtP0r1pciDUAv3YcALGMYSks5JcafJMmeicqtVtnwC3T12oCkphDuvA6c4CYRBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/get-soda/soda-releases/main/releases/Soda202611271848-202611131314.delta" sparkle:deltaFrom="202611131314" length="11273110" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GAiid/yp59rjrNSU8dQRwT5ECCjoBpy1DeE8QnqH6AbzBofe8/WJaVaSoCZte45yblPF2HjZ38iMxo31O/bpCA=="/>
+                <enclosure url="https://raw.githubusercontent.com/get-soda/soda-releases/main/releases/Soda202611271848-202611131115.delta" sparkle:deltaFrom="202611131115" length="11256554" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ToCccRPpI8OQ3coCf8AhEdjjPc36HPmlUO1PqPPNogHWACxV6mkRbo0AyJK/Jfnfwj8lw344GHqT5nurnxtxDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.16-beta.1</title>
             <pubDate>Fri, 27 Nov 2026 10:02:47 +0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
